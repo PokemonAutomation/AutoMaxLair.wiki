@@ -1,5 +1,5 @@
 # Additional hardware
-AutoMaxLair requires some hardware to function. For a comprehensive hardware setup guide can be found in the [SwSh-Arduino GitHub page](https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/README.md#choose-your-hardware). To summarize, you will need:
+AutoMaxLair requires some hardware to function. For a comprehensive hardware setup guide, refer to the [SwSh-Arduino GitHub page](https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/README.md#choose-your-hardware). To summarize, you will need:
 1. A Nintendo Switch (the Switch Lite will **not** work as the HDMI output is required.
 1. A computer that you can leave on for hours at a time while the bot is running.
 1. An HDMI capture card or capture stick so the computer can view the HDMI output of the Switch.
@@ -12,7 +12,7 @@ AutoMaxLair requires additional software to run that is not included in the GitH
 ## Python installation
 1. Go to Python's [downloads page](https://www.python.org/downloads/).
 1. If you are not using Windows as your operating system, navigate to the page relevant to your operating system.
-1. Download the latest version 3.8 version (3.8.9 at the time of this writing) from the "Looking for a specific release?" section. We officially support Python 3.6-3.8, although 3.9 may work for some users.
+1. Download the latest version 3.8 version (3.8.9 at the time of this writing) from the "Looking for a specific release?" section. We officially support Python 3.6-3.8, although 3.9 should work as well.
 1. When the installer has finished downloading, run it to begin installing Python
 1. **IMPORTANT (for Windows users only):** during the installation, select the option to add Python to the PATH. Not doing so will result in errors later on.
 1. Finish installing Python.
@@ -32,7 +32,8 @@ Resolution: Python was not added to the PATH during installation. Return to the 
 Tesseract OCR is an engine for reading text from images. We use it to read text from the Switch video output so we can make decisions based on that text.
 ### Windows users
 1. Go to the Tesseract repository in the [UB Mannheim Github](https://github.com/UB-Mannheim/tesseract/wiki).
-1. Download and install the appropriate version for your operating system. Most users should download the 64-bit version.
+1. Download and install the appropriate version for your operating system. Most users should download the 64-bit version. Make note of where you install Tesseract as this information is needed later.
+1. If your game language is not English, you need to download Tesseract language data specific to your language. These files can be found on the [Tesseract GitHub](https://github.com/tesseract-ocr/tessdata). After locating the relevant file (e.g., `fra.traineddata` for French) and downloading it, move it to the `tessdata` folder in your Tesseract installation folder.
 ### Mac users
 Coming soon!
 ## Microcontroller programmer installation
