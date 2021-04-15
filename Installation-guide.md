@@ -8,7 +8,9 @@ AutoMaxLair requires some hardware to function. For a comprehensive hardware set
 2. Wires for connecting the USB-to-UART converter to your microcontroller. See the guide linked above for more details.
 
 # Software installation
-AutoMaxLair requires additional software to run that is not included in the GitHub repository. This section will guide you through installing these necessary external tools.
+All of AutoMaxLair's code can be found in this GitHub repository. To download the latest version, head to the [releases](https://github.com/PokemonAutomation/AutoMaxLair/releases) page. Download the zipped files and extract them in a convenient place.
+
+AutoMaxLair also requires additional software to run that is not included in the GitHub repository. This section will guide you through installing these necessary external tools.
 ## Python installation
 1. Go to Python's [downloads page](https://www.python.org/downloads/).
 1. If you are not using Windows as your operating system, navigate to the page relevant to your operating system.
