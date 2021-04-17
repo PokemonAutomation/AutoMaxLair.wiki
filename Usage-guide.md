@@ -30,7 +30,9 @@ If everything was configured correctly, the bot will run until it finds a shiny 
 
 If you want to quit the program prematurely, press exit button or the Q key while the focus is on the Output window. The program will quit before the next scheduled action. It is not possible to restart the program mid-way through a run; you will have to finish the run manually or reset your game before starting the bot again. If you do reset the game, note that you must talk to the scientist to clear her dialogue about quitting mid Dynamax Adventure before starting the bot again.
 ## Troubleshooting
-In general, any error or warning shown in the log or in the console should be taken seriously. Errors are often descriptive so please take the time to read and attempt to understand an error before seeking external help in solving it. Some common errors are tabulated below; if you are still unsure what is wrong, please submit an issue on GitHub or reach out on our Discord.
+In general, any error or warning shown in the log or in the console should be taken seriously. Errors are often descriptive so please take the time to read and attempt to understand an error before seeking external help in solving it. Some common errors are tabulated in Table 1; if you are still unsure what is wrong, please submit an issue on GitHub or reach out on our Discord.
+
+Table 1: Frequently encountered errors when trying to run AutoMaxLair for the first time and their resolutions.
 Error|Resolution
 -----|----------
 "No module named xyz"|One or more of the additional Python modules was not installed. Revisit the Installation Guide.
@@ -45,9 +47,9 @@ The program runs, but no coloured boxes appear on the screen.|The boxes are not 
 The program starts, but gets stuck in a certain spot (e.g., on the "Fight" menu) with the video playing but no actions being performed.|If there is a black border all the way around the game video, the Switch's Screen Size needs to be changed to 100%. See [Nintendo's guide](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22331/~/how-to-adjust-the-tv-settings) for instructions on this step.
 When checking the caught Pokemon for shininess, the small red rectangle partially overlaps with the grey Galar symbol.|This behaviour is normal; the Galar symbol will be shifted to the right in the case of a shiny.
 # Advanced operation
-In addition to the standard mode which always finishes the Dynamax Adventure without resetting the game, three additional modes can be implemented by updating the appropriate field in `Config.ini`. These modes are summarized in Table 1.
+In addition to the standard mode which always finishes the Dynamax Adventure without resetting the game, four additional modes can be implemented by updating the appropriate field in `Config.ini`. These modes are summarized in Table 2.
 
-Table 1: Summary of the benefits and drawbacks of using the different operation modes.
+Table 2: Summary of the benefits and drawbacks of using the different operation modes.
 Mode|Benefits|Drawbacks
 ----|--------|---------
 Default|Accumulates Dynite Ore.|Lower win rate, especially against difficult bosses. Wastes balls used to catch the legendary.
