@@ -48,3 +48,5 @@ Coming soon!
 Most of the time, your computer will automatically install the correct drivers for your USB-to-UART adaptor. However, some users may have to manually install drivers for this device.
 ### CP201x devices
 1. Visit the [Silicon Labs page on driver installation](https://www.silabs.com/community/interface/knowledge-base.entry.html/2016/12/30/downloading_cp210xd-ek07) and follow the instructions there.
+### PLxxxx devices
+Knock-off devices (which are common) may not be supported by the default drivers. If your device is not working, a [workaround can be found here](https://www.connectix.nl/pl2303hxa-phased-out-since-2012-please-contact-your-supplier-solved/).
