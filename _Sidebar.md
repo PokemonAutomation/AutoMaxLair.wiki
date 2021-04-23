@@ -6,4 +6,4 @@
 
 [3. Usage Guide](https://github.com/PokemonAutomation/AutoMaxLair/wiki/Usage-guide)
 
-[4. Troubleshooting]((https://github.com/PokemonAutomation/AutoMaxLair/wiki/Troubleshooting)
+[4. Troubleshooting](https://github.com/PokemonAutomation/AutoMaxLair/wiki/Troubleshooting)
