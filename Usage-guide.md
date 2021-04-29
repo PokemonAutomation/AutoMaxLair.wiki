@@ -16,6 +16,7 @@ Before you run the bot, it needs to know certain things about your hardware setu
 This section details how you should set up your game and computer for your first AutoMaxLair run.
 ## In-game setup
 1. Ensure your text speed is set to "Fast".
+1. Turn off battle animations.
 1. Ensure the setting for sending Pokemon to a box automatically is on.
 1. Stock up on balls. The bot catches every rental Pokemon so it will spend a lot of the `BASE_BALL` especially. We recommend you have at least one Poke ball in your inventory as well, even if you are not using it for any of your catches.
 1. Sort your ball bag by first favouriting your `BASE_BALL` and `LEGENDARY_BALL`, then sorting "By type", then sorting by "Favorites first". This sequence should place your chosen balls at the top of your bag with Poke balls directly underneath.
