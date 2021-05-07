@@ -5,7 +5,7 @@ Before you run the bot, it needs to know certain things about your hardware setu
 ## Manual configuration
 1. Open `Config.sample.toml` in Notepad (or similar text editor).
 1. Click "File" -> "Save As".
-1. Change the name to `Config.toml`. Ensure that the file is saved as a `.toml` file (and not a `.txt` file) by changing "Save as type:" to "All Files (*.*)".
+1. Change the name to `Config.toml`. Ensure that the file is saved as a `.toml` file (and not a `.txt` file) by changing "Save as type:" to "All Files (\*.*)".
 1. Following the instructions, modify every value that comes **before** the `ADVANCED` section to suit your setup. The bot will hunt the top-most saved legendary path you have by default (although this behaviour can be changed in the `ADVANCED` section).
 1. If your game language is not in English, change the `LANGUAGE` value to your game's language. The supported languages are shown in the bottom portion of the file; if you cannot find a section for your language (e.g., `[Spanish]`) then we do not support your language out of the box. You can manually add your language by copying one of the other language's sections and replacing the values with phrases from your language.
 ## Configuration using the UI (Windows only)
