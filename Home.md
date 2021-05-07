@@ -1,5 +1,5 @@
-Welcome to the AutoMaxLair wiki!
+# Welcome to the AutoMaxLair wiki!
 
 Check the side bar for instructions on getting started with AutoMaxLair.
 
-We're still working on this site, so sit tight while we add content!
+If you get stuck or can't figure out an issue even after consulting the troubleshooting guide, please reach out to us on the [Pokemon Automation Discord server](https://discord.gg/pokemonautomation).
