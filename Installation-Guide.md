@@ -29,7 +29,9 @@ Error: An error shows up saying `'pip' is not recognized as an internal or exter
 
 Resolution: Python was not added to the PATH during installation. Return to the section on Python installation.
 ### Mac users
-1. Install the requirements from the command line.
+1. Install the modules from the command line.  
+`pip install -r /path/to/requirements.txt`  
+If you're unfamiliar with the command line, you can type `pip install -r ` and then drag the requirements.txt file into the terminal
 ## Tesseract installation
 Tesseract OCR is an engine for reading text from images. We use it to read text from the Switch video output so we can make decisions based on that text.
 ### Windows users
@@ -37,7 +39,14 @@ Tesseract OCR is an engine for reading text from images. We use it to read text 
 1. Download and install the appropriate version for your operating system. Most users should download the 64-bit version. Make note of where you install Tesseract as this information is needed later.
 1. If your game language is not English, you need to download Tesseract language data specific to your language. These files can be found on the [Tesseract GitHub](https://github.com/tesseract-ocr/tessdata). After locating the relevant file (e.g., `fra.traineddata` for French) and downloading it, move it to the `tessdata` folder in your Tesseract installation folder.
 ### Mac users
-Coming soon!
+1. Install [homebrew](https://brew.sh/).  
+```/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"```
+2. Install enchant and tesseract.  
+    `brew update`  
+    `brew install enchant`  
+    `brew install tesseract`  
+3. Install extra Tesseract languages as needed using
+`brew install tesseract-lang`
 ## Microcontroller programmer installation
 AutoMaxLair uses a microcontroller to send button presses to the switch by pretending to be a USB controller. You will need to install a program to load the microcontroller programs we supply onto your microcontroller.
 ### Teensy 2.0 or Teensy 2.0++
