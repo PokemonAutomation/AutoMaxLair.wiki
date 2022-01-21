@@ -1,4 +1,8 @@
 # Welcome to the AutoMaxLair wiki!
+**NOTE: the functionality of AutoMaxLair has now been implemented in the user-friendly [ComputerControl program suite](https://github.com/PokemonAutomation/ComputerControl).**
+We advise using the Python version only if:
+* You want to modify the code yourself, or
+* You want to hunt bosses with certain IV distributions.
 
 Check the side bar for instructions on getting started with AutoMaxLair.
 
