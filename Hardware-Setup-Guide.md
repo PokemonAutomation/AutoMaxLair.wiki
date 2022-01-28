@@ -1,4 +1,4 @@
-This guide assumes you have already reviewed the excellent resources [elsewhere on the PokemonAutomation repository family](https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/README.md#choose-your-hardware) on connecting your USB-to-UART converter to your microcontroller. With that out of the way, the following hardware configuration must also be done.
+This guide assumes you have already reviewed the excellent resources [elsewhere on the PokemonAutomation repository family](https://github.com/PokemonAutomation/About/) on connecting your USB-to-UART converter to your microcontroller. With that out of the way, the following hardware configuration must also be done.
 1. Plug your HDMI capture card into your computer (skip this step if you are using a PCIe capture card).
 1. Plug one end of your HDMI cable into the Switch Dock and the other into the HDMI capture card.
 1. With the Switch docked, navigate to the TV settings and change the the resolution to 1080p and the screen size to 100% under "Adjust Screen Size".
