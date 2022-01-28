@@ -25,7 +25,7 @@ This section details how you should set up your game and computer for your first
 We recommend running AutoMaxLair for the first time in IDLE (or another Python IDE) so any errors are easily noted in the console.
 1. Open the main script in IDLE by right-clicking `auto_max_lair.py` and selecting "Edit in IDLE". If that option does not appear, start IDLE and then click "File" -> "Open", then navigate to `auto_max_lair.py` and select it.
 1. Select the script window and press F5 on the keyboard to run it.
-1. Make note of the messages shown in the Python Shell. Don't be discouraged if an error (indicated by red text) appears! Most users will miss something on their first try.
+1. Make note of the messages shown in the Python Shell. Don't be discouraged if an error (indicated by red text) appears! Most users will miss something on their first try. Head to our [troubleshooting](https://github.com/PokemonAutomation/AutoMaxLair/wiki/Troubleshooting) page for help diagnosing your error.
 
 If everything was configured correctly, the bot will run until it finds a shiny legendary or until it runs out of resources. Depending on the boss, it should take a day or two on average if you have the shiny charm (15 minutes per run, variable success rate but usually above 50%, 1/100 shiny chance for the legendary with the Shiny Charm). It will also keep any other shiny Pokemon it finds but will continue running after (when using the default mode). 
 
